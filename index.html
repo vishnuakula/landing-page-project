@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acme Inc. - Innovative Solutions for a Digital World</title>
+    <meta name="description" content="Acme Inc. provides cutting-edge solutions in web development, cloud services, and digital marketing. Let us help you build the future.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Defer JS for performance -->
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- Header: Contains the logo, navigation, and mobile menu toggle -->
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <a href="/" class="logo" aria-label="Acme Inc. homepage">
+                    <img src="https://res.cloudinary.com/dpfbgh5ok/image/upload/v1764599836/An_elegant_and_professional_design_of_what_can_be_ct0p2j.jpg" alt="Acme Inc. Logo">
+                </a>
+
+                <!-- Mobile navigation toggle button -->
+                <button class="nav-toggle" aria-label="toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+                    <span class="hamburger"></span>
+                </button>
+
+                <!-- Primary Navigation -->
+                <nav class="primary-navigation" id="primary-navigation">
+                    <ul class="nav-list" role="menubar">
+                        <li role="none"><a href="#" class="nav-link" role="menuitem">Home</a></li>
+                        
+                        <!-- Dropdown for Features -->
+                        <li class="dropdown" role="none">
+                            <a href="#" class="nav-link has-dropdown" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                                Features
+                                <svg class="dropdown-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                                </svg>
+                            </a>
+                            <ul class="dropdown-menu" role="menu">
+                                <li role="none"><a href="#" class="dropdown-link" role="menuitem">Feature One</a></li>
+                                <li role="none"><a href="#" class="dropdown-link" role="menuitem">Feature Two</a></li>
+                                <li role="none"><a href="#" class="dropdown-link" role="menuitem">Feature Three</a></li>
+                            </ul>
+                        </li>
+
+                        <!-- Dropdown for Services -->
+                        <li class="dropdown" role="none">
+                            <a href="#" class="nav-link has-dropdown" role="menuitem" aria-haspopup="true" aria-expanded="false">
+                                Services
+                                <svg class="dropdown-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                                </svg>
+                            </a>
+                            <ul class="dropdown-menu" role="menu">
+                                <li role="none"><a href="#" class="dropdown-link" role="menuitem">Web Development</a></li>
+                                <li role="none"><a href="#" class="dropdown-link" role="menuitem">Cloud Solutions</a></li>
+                                <li role="none"><a href="#" class="dropdown-link" role="menuitem">Digital Marketing</a></li>
+                            </ul>
+                        </li>
+
+                        <li role="none"><a href="#" class="nav-link" role="menuitem">About</a></li>
+                        <li role="none"><a href="#" class="nav-link" role="menuitem">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main content of the page -->
+    <main>
+        <!-- Hero Section: Big, bold introduction -->
+        <section class="hero">
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <h1 class="hero-title animate-on-scroll">Innovate, Create, Elevate</h1>
+                <p class="hero-subtitle animate-on-scroll">We build beautiful, functional, and scalable digital experiences that drive growth and success for your business.</p>
+                <a href="#" class="btn btn-primary animate-on-scroll">Get Started</a>
+            </div>
+        </section>
+
+        <!-- Features Section: Highlights key offerings -->
+        <section class="features-section">
+            <div class="container">
+                <h2 class="section-title">Why Choose Us?</h2>
+                <p class="section-subtitle">Our expertise is your competitive advantage.</p>
+                <div class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <article class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <img src="https://res.cloudinary.com/dpfbgh5ok/image/upload/v1764600210/Stock_Image__AGILE_icon_methodology_vector_y30bqs.jpg" alt="" aria-hidden="true">
+                        </div>
+                        <h3 class="feature-title">Agile Development</h3>
+                        <p class="feature-description">We use agile methodologies to deliver high-quality software quickly and efficiently, adapting to your needs.</p>
+                    </article>
+                    <!-- Feature Card 2 -->
+                    <article class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <img src="https://res.cloudinary.com/dpfbgh5ok/image/upload/v1764600315/download_1_vgxitv.jpg" alt="" aria-hidden="true">
+                        </div>
+                        <h3 class="feature-title">User-Centric Design</h3>
+                        <p class="feature-description">Our designs are intuitive and engaging, ensuring a seamless user experience that delights your customers.</p>
+                    </article>
+                    <!-- Feature Card 3 -->
+                    <article class="feature-card animate-on-scroll">
+                        <div class="feature-icon">
+                            <img src="https://res.cloudinary.com/dpfbgh5ok/image/upload/v1764600389/Experience_seamless_and_reliable_connectivity_with_yheghy.jpg" alt="" aria-hidden="true">
+                        </div>
+                        <h3 class="feature-title">Scalable Solutions</h3>
+                        <p class="feature-description">We build robust and scalable applications that grow with your business, ready for future challenges.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer: Contains copyright and legal links -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Acme Inc. All rights reserved.</p>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
